@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { ToastContainer } from "react-toastify";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Duke Shop",
+  title: "Dukey - Shop",
   description: "The best place to buy Duke merchandise",
 };
 
@@ -34,6 +35,7 @@ export default function RootLayout({
           {children}
           <Footer />
         </div>
+        <ToastContainer position="top-right" />
       </body>
     </html>
   );

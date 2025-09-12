@@ -1,5 +1,6 @@
 import SeachBar from "@/components/SeachBar";
-import { Bell, Home, ShoppingCart } from "lucide-react";
+import ShoppingCartIcon from "@/components/ShoppingCartIcon";
+import { Bell, Home } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
@@ -27,7 +28,7 @@ const Navbar = () => {
           <Home className="w-4 h-4 text-gray-600" />
         </Link>
         <Bell className="w-4 h-4 text-gray-600" />
-        <ShoppingCart className="w-4 h-4 text-gray-600" />
+        <ShoppingCartIcon />
         <Link href="/login">Sign in</Link>
       </div>
     </nav>
